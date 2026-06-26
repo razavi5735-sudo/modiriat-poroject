@@ -1,0 +1,41 @@
+body{
+    direction: rtl;
+    background: whitesmoke;
+}
+
+h1{
+    text-align: center;
+}
+h2{
+    background: #2f4054;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px;
+
+}
+.kolli{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+}
+.board{
+    flex: 1;
+    border-radius: 8px;
+    background: white;
+    height: 380px;
+}
+.ghesmatha{
+    border: 1px;
+    background: whitesmoke;
+    border-radius: 8px;
+    border-right: 5px solid deepskyblue;
+    padding: 5px;
+    margin: 20px;
+
+}
+.ghesmatha:hover{
+    background: lightskyblue;
+}
